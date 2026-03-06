@@ -1,11 +1,9 @@
 public class Estudiante {
 
-    // ===== ATRIBUTOS PRIVADOS =====
     private String nombre;
     private int edad;
     private double promedio;
 
-    // ===== CONSTRUCTOR VACÍO =====
     public Estudiante() {
 
         // valores por defecto
@@ -14,7 +12,6 @@ public class Estudiante {
         promedio = 0.0;
     }
 
-    // ===== CONSTRUCTOR COMPLETO =====
     public Estudiante(String nombre, int edad, double promedio) {
 
         // asignar valores recibidos
@@ -22,8 +19,6 @@ public class Estudiante {
         this.edad = edad;
         this.promedio = promedio;
     }
-
-    // ===== GETTERS =====
 
     public String getNombre() {
         return nombre;
@@ -36,8 +31,6 @@ public class Estudiante {
     public double getPromedio() {
         return promedio;
     }
-
-    // ===== SETTERS =====
 
     public void setNombre(String nombre) {
         this.nombre = nombre;
@@ -57,7 +50,6 @@ public class Estudiante {
         this.promedio = promedio;
     }
 
-    // ===== MÉTODO PARA SABER SI APROBÓ =====
     public boolean haAprobado() {
 
         // retorna true si el promedio es mayor o igual a 3.0
@@ -68,7 +60,6 @@ public class Estudiante {
         }
     }
 
-    // ===== MÉTODO PARA MOSTRAR INFORMACIÓN =====
     public void mostrarInfo() {
 
         // mostrar datos básicos
